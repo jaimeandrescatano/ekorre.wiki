@@ -1,5 +1,5 @@
 <b>Welcome to the ekorre wiki!</b>
 
-This is <b>ekorre.org</b> Github webpage
+This is <b>ekorre.org</b> Github wiki
 
-Contact: <a href="mailto:info@ekorre.org" _target=blank>info@ekorre.org</a>
+All the information related to this scripts is here: [ekorre github page](https://jaimeandrescatano.github.io/ekorre/)
