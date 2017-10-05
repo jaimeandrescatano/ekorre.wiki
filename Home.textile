@@ -2,4 +2,6 @@
 
 This is <b>ekorre.org</b> Github wiki
 
-All the information related to this scripts is here: [ekorre github page](https://jaimeandrescatano.github.io/ekorre/)
+All the information related to this scripts is here: <a href="https://jaimeandrescatano.github.io/ekorre/">ekorre github page</a>
+
+
